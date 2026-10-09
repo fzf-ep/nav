@@ -1,0 +1,7 @@
+语音交互：唤醒词 -> VAD -> AEC -> ASR -> NLU/LLM -> TTS
+VAD(Voice Activity Detection, 语音活动检测)：判断音频里有没有人声，识别说话开始和结束，切除静音，避免误触或过早阶段
+AEC(Acoustic Echo Cancellation, 回升消除)：消除设备扬声器播放出的声音或麦克风再次采集形成的回升，防止AI被“自己说的话”干扰
+ASR(Automatic Speech Recognition, 自动语音识别)：把语音信号转成文字
+NLU/LLM(Natural Language Understanding/Large Language MOdel, 自然语言理解/大语言模型)：NLU负责理解意图、实体、上下文；LLM负责生成回复、组织表达、进行推理和对话管理
+TTS(Text-to-Speech, 文本转语音)：把系统生成的文字回复合成语音
+
